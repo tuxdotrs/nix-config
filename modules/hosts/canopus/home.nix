@@ -1,11 +1,20 @@
 {config, ...}: {
-  flake.modules.homeManager.canopus = {pkgs, ...}: {
+  flake.modules.homeManager.canopus = {
+    pkgs,
+    osConfig,
+    ...
+  }: {
     imports = with config.flake.modules.homeManager; [
       desktop
     ];
 
     tnix = {
       desktop = {
+        hermes-desktop = {
+          enable = true;
+          tokenFile = osConfig.sops.secrets.hermes-desktop-token.path;
+        };
+
         hyprland = {
           enable = true;
           monitorConfig = ''

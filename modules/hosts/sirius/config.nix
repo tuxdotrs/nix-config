@@ -141,6 +141,11 @@
       alloy = {
         sopsFile = ./secrets.yaml;
       };
+
+      hermes-desktop-token = {
+        sopsFile = ./secrets.yaml;
+        owner = userName;
+      };
     };
 
     # --- Networking ---

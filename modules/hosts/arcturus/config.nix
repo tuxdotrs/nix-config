@@ -64,6 +64,11 @@
         hermes-agent = {
           enable = true;
           environmentFiles = [innerArgs.config.sops.secrets.hermes.path];
+          backend = {
+            mode = "serve";
+            waitFor = "interface";
+            interfaceName = innerArgs.config.services.netbird.clients.${hostName}.interface;
+          };
         };
 
         cyber-tux = {

@@ -16,6 +16,7 @@
     options.tnix.services.hermes-agent = {
       enable = lib.mkEnableOption "Hermes Agent";
       environmentFiles = options.services.hermes-agent.environmentFiles;
+      backend = options.services.hermes-agent.backend;
     };
 
     config = lib.mkIf cfg.enable {
@@ -26,6 +27,7 @@
           default = "glm-5.3-flash";
         };
         environmentFiles = cfg.environmentFiles;
+        backend = cfg.backend;
         addToSystemPackages = true;
 
         extraPlugins = [

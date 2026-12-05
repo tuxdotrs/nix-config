@@ -1,11 +1,16 @@
 {config, ...}: {
-  flake.modules.homeManager.sirius = {
+  flake.modules.homeManager.sirius = {osConfig, ...}: {
     imports = with config.flake.modules.homeManager; [
       desktop
     ];
 
     tnix = {
       desktop = {
+        hermes-desktop = {
+          enable = true;
+          tokenFile = osConfig.sops.secrets.hermes-desktop-token.path;
+        };
+
         hyprland = {
           enable = true;
           monitorConfig = ''
