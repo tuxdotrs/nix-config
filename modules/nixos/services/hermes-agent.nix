@@ -8,6 +8,14 @@
     ...
   }: let
     cfg = config.tnix.services.hermes-agent;
+
+    # The service PATH only gets extraPackages; systemPackages keeps them for the CLI too.
+    tools = with pkgs; [
+      nodejs
+      agent-browser
+      ffmpeg
+      chromium
+    ];
   in {
     imports = [
       inputs.hermes-agent.nixosModules.default
@@ -22,10 +30,14 @@
     config = lib.mkIf cfg.enable {
       services.hermes-agent = {
         enable = true;
-        settings.model = {
-          provider = "zai";
-          default = "glm-5.3-flash";
+        settings = {
+          model = {
+            provider = "zai";
+            default = "glm-5.3-flash";
+          };
+          browser.executable_path = lib.getExe pkgs.chromium;
         };
+        extraPackages = tools;
         environmentFiles = cfg.environmentFiles;
         backend = cfg.backend;
         addToSystemPackages = true;
@@ -40,11 +52,7 @@
         ];
       };
 
-      environment.systemPackages = with pkgs; [
-        nodejs
-        agent-browser
-        ffmpeg
-      ];
+      environment.systemPackages = tools;
 
       users.users.${userName}.extraGroups = ["hermes"];
     };
