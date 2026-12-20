@@ -4,7 +4,7 @@
       enable = true;
 
       defaultApplications = {
-        "x-scheme-handler/discord" = "vesktop.desktop";
+        "x-scheme-handler/discord" = "com.discord.libdiscord.desktop";
 
         "text/html" = "brave-origin.desktop";
         "x-scheme-handler/http" = "brave-origin.desktop";
