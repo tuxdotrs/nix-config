@@ -2460,11 +2460,11 @@
     },
     "twm": {
       "locked": {
-        "lastModified": 1797846524,
-        "narHash": "sha256-3LAqsnjPV+6MG/KSVUFQnkAIAnIS9MhACgO2u4I4rzA=",
+        "lastModified": 1797850569,
+        "narHash": "sha256-6BTxLaYbqfQ/U4Sf9HQk+nnWK98BDA7mcKAym3OfRV8=",
         "owner": "tuxdotrs",
         "repo": "twm",
-        "rev": "952f8e1be92b69c0b8917f567d3c92348ca4ccd1",
+        "rev": "b437d0c673de79f8c34e5235eed7f0b1b651debd",
         "type": "github"
       },
       "original": {
