@@ -35,6 +35,7 @@
               ".config/BraveSoftware"
               ".config/zed"
               ".local/share/discord-phoenix"
+              ".local/share/keyrings"
               ".config/sops"
               ".config/nix"
               ".config/coderv2"
