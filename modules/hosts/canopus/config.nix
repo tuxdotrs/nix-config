@@ -64,6 +64,7 @@
               ".orca"
               ".config/orca"
               ".zcode"
+              ".gemini"
               ".config/ZCode"
               ".pi/agent/sessions"
               ".omp"
@@ -176,6 +177,7 @@
       galaxy-buds-client
       impala
       llm-agents.claude-code
+      llm-agents.antigravity-cli
       llm-agents.orca
       llm-agents.zcode
       coder

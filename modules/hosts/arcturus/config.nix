@@ -37,6 +37,7 @@
               ".claude"
               ".orca"
               ".config/orca"
+              ".gemini"
               ".pi/agent/sessions"
               ".omp"
               ".hermes"
@@ -215,6 +216,7 @@
     environment.systemPackages = with pkgs; [
       impala
       llm-agents.claude-code
+      llm-agents.antigravity-cli
       llm-agents.orca
     ];
 
