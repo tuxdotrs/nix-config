@@ -64,7 +64,9 @@
       ];
     };
 
-  mkNixOSNode = hostName: {system ? "x86_64-linux"}: {
+  mkNixOSNode = hostName: {
+    system ? "x86_64-linux",
+  }: {
     hostname = hostName;
     profiles.system = {
       user = "root";
@@ -76,7 +78,9 @@
     inputs.deploy-rs.lib.${system}.activate.custom configuration.activationPackage
     "${configuration.activationPackage}/activate";
 
-  mkDroidNode = hostName: {system ? "aarch64-linux"}: {
+  mkDroidNode = hostName: {
+    system ? "aarch64-linux",
+  }: {
     hostname = hostName;
     profiles.system = {
       sshUser = "nix-on-droid";
