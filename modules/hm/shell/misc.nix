@@ -11,6 +11,7 @@
       lsof
       trok
       localsend-cli
+      blip
 
       (writeShellScriptBin "hm-override" ''
         #!/usr/bin/env bash

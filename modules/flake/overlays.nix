@@ -21,6 +21,7 @@
           };
       });
       localsend-cli = prev.callPackage ../../packages/localsend-cli.nix {};
+      blip = prev.callPackage ../../packages/blip.nix {};
       webmail = prev.callPackage ../../packages/webmail {};
       photocraft = prev.callPackage ../../packages/craft/photocraft.nix {};
       lightcraft = prev.callPackage ../../packages/craft/lightcraft.nix {};
@@ -63,6 +64,7 @@
 
     packages.omasnap = pkgs.omasnap;
     packages.localsend-cli = pkgs.localsend-cli;
+    packages.blip = pkgs.blip;
     packages.webmail = pkgs.webmail;
     packages.photocraft = pkgs.photocraft;
     packages.lightcraft = pkgs.lightcraft;
