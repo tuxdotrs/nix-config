@@ -159,6 +159,8 @@
       wireless.iwd = {
         enable = true;
         settings = {
+          General.DisablePMKSA = true;
+          Rank.BandModifier5GHz = 2.0;
           Network = {
             EnableIPv6 = true;
           };
